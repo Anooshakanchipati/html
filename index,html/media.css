@@ -1,0 +1,157 @@
+/* ---------- GLOBAL STYLES ---------- */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff8f0;
+  color: #333;
+}
+
+h1, h2, h3 {
+  text-align: center;
+}
+
+header {
+  background-color: #ffb6b9;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  flex-wrap: wrap;
+}
+
+header h1 {
+  color: #fff;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 600;
+}
+
+/* ---------- HERO SECTION ---------- */
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+  background: linear-gradient(to right, #ffb6b9, #fae3d9);
+  border-bottom: 2px solid #f9d5a7;
+}
+
+.hero h2 {
+  font-size: 2rem;
+  color: #333;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+/* ---------- MENU SECTION ---------- */
+.menu {
+  padding: 40px 20px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  justify-items: center;
+}
+
+.card {
+  background-color: #fff;
+  width: 250px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover; /* ✅ All images same size */
+}
+
+.card h3 {
+  margin: 10px 0;
+}
+
+.icons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  font-size: 1.2rem;
+}
+
+.card p {
+  text-align: center;
+  font-weight: 600;
+  color: #ff5e6c;
+}
+
+/* ---------- PAYMENT SECTION ---------- */
+.payment {
+  text-align: center;
+  background-color: #fae3d9;
+  padding: 30px 20px;
+  border-top: 2px solid #f9d5a7;
+}
+
+.pay-options ul {
+  list-style: none;
+  padding: 0;
+}
+
+.pay-options li {
+  font-weight: 600;
+  color: #333;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #ffb6b9;
+  color: #fff;
+}
+
+/* ---------- MEDIA QUERIES ---------- */
+
+/* Tablets */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+  }
+  .hero h2 {
+    font-size: 1.6rem;
+  }
+  .card {
+    width: 90%;
+  }
+}
+
+/* Mobiles */
+@media (max-width: 480px) {
+  header ul {
+    flex-direction: column;
+    align-items: center;
+  }
+  .hero {
+    padding: 30px 10px;
+  }
+  .card img {
+    height: 180px;
+  }
+}

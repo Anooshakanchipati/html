@@ -1,0 +1,40 @@
+body {
+  scroll-behavior: smooth;
+}
+
+section {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+h2 {
+  margin-bottom: 30px;
+}
+
+/* Hero Section */
+.hero {
+ 
+  
+display: flex;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+
+#hero h1, #hero p {
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+/* Navbar fix for ScrollSpy offset */
+body::before {
+  content: "";
+  display: block;
+  height: 70px;
+}
+
+.card-img-top {
+  height: 500px;
+  object-fit: cover;
+}
+

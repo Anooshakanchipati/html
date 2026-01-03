@@ -1,0 +1,13 @@
+<ul id="tasksList"></ul>
+
+<script>
+const tasks = ["Task One", "Task Two", "Task Three" ,"task four"];
+const tasksList = document.getElementById("tasksList");
+
+tasks.forEach(item => {
+  const li = document.createElement("li");
+  li.textContent = item;
+  tasksList.appendChild(li);
+});
+</script>  
+
